@@ -1,0 +1,17 @@
+employeeId,firstName,lastName,email,department,salary
+EMP001,John,Doe,john.doe@company.com,Engineering,75000
+EMP002,Jane,Smith,jane.smith@company.com,Marketing,65000
+EMP003,Bob,Johnson,bob.johnson@company.com,Engineering,80000
+EMP004,Alice,Williams,alice.williams@company.com,HR,55000
+EMP005,Charlie,Brown,charlie.brown@company.com,Finance,70000
+EMP006,Diana,Davis,diana.davis@company.com,Engineering,85000
+EMP007,Edward,Miller,edward.miller@company.com,Marketing,60000
+EMP008,Fiona,Wilson,fiona.wilson@company.com,HR,52000
+EMP009,George,Moore,george.moore@company.com,Finance,72000
+EMP010,Helen,Taylor,helen.taylor@company.com,Engineering,78000
+EMP011,Ivan,Anderson,ivan.anderson@company.com,Sales,68000
+EMP012,Julia,Thomas,julia.thomas@company.com,Sales,66000
+EMP013,Kevin,Jackson,kevin.jackson@company.com,IT,71000
+EMP014,Laura,White,laura.white@company.com,IT,73000
+EMP015,Michael,Harris,michael.harris@company.com,Operations,58000
+

@@ -1,0 +1,17 @@
+employeeId,firstName,lastName,email,department,salary
+EMP-001,John,Smith,john.smith@company.com,Engineering,75000
+EMP-002,Jane,Doe,jane.doe@company.com,Marketing,65000
+,Missing,ID,missing.id@company.com,HR,50000
+EMP-004,Bob,Wilson,bob.wilson@company.com,Engineering,INVALID
+EMP-005,Alice,Brown,alice.brown@company.com,Finance,72000
+EMP-006,Charlie,Davis,charlie.davis@company.com,Sales,68000
+,Another,Missing,another.missing@company.com,IT,55000
+EMP-008,Diana,Miller,diana.miller@company.com,Engineering,82000
+EMP-009,Edward,Jones,edward.jones@company.com,Marketing,INVALID
+EMP-010,Fiona,Taylor,fiona.taylor@company.com,HR,58000
+EMP-011,George,Anderson,george.anderson@company.com,Finance,76000
+EMP-012,Helen,Thomas,helen.thomas@company.com,Sales,INVALID
+EMP-013,Ivan,Jackson,ivan.jackson@company.com,Engineering,88000
+EMP-014,Julia,White,julia.white@company.com,Marketing,62000
+EMP-015,Kevin,Harris,kevin.harris@company.com,IT,71000
+
